@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter & Verse | Bookstore &amp; Shopping Cart</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="cart.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation -->
+    <header class="topbar">
+      <div class="brand">📚 Chapter &amp; Verse</div>
+      <nav class="top-links">
+        <a href="index.html">Register</a>
+        <a href="forgot-password.html">Forgot Password</a>
+        <a href="books.html">Book Details</a>
+        <a href="cart.html" class="active-link">Cart (<span id="navCartCount">0</span>)</a>
+      </nav>
+    </header>
+
+    <!-- Main Store + Cart Layout -->
+    <div class="store-layout">
+      <!-- Left: Book Catalog Grid -->
+      <section class="catalog-section">
+        <div class="section-header">
+          <h1>Featured Books</h1>
+          <p>Click "Add to Cart" to build your order.</p>
+        </div>
+        <div id="catalogGrid" class="catalog-grid">
+          <!-- Book cards injected dynamically by cart.js -->
+        </div>
+      </section>
+
+      <!-- Right: Shopping Cart Panel -->
+      <aside class="cart-panel" aria-label="Shopping Cart">
+        <div class="cart-header">
+          <h2>🛒 Your Cart</h2>
+          <button type="button" id="clearCartBtn" class="clear-btn">Clear All</button>
+        </div>
+
+        <div id="cartItemsContainer" class="cart-items">
+          <!-- Cart items injected dynamically by cart.js -->
+        </div>
+
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Total Items:</span>
+            <strong id="summaryCount">0</strong>
+          </div>
+          <div class="summary-row total-row">
+            <span>Total Amount:</span>
+            <strong id="summaryTotal">₹0</strong>
+          </div>
+          <button type="button" id="checkoutBtn" class="checkout-btn">Proceed to Checkout</button>
+          <p id="checkoutStatus" class="checkout-status" role="status"></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script src="cart.js"></script>
+</body>
+</html>
