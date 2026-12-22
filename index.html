@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter & Verse | Create Account</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="split-card">
+      <!-- Left Visual Banner -->
+      <aside class="hero-panel">
+        <div class="hero-overlay">
+          <span class="brand-badge">📚 Chapter &amp; Verse</span>
+          <h2>Your next great adventure starts on page one.</h2>
+          <p>Join 50,000+ readers discovering curated fiction, rare editions, and personalized book recommendations.</p>
+          <div class="hero-perks">
+            <span>✨ 15% off your first order</span>
+            <span>🚚 Free express shipping</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Form Panel -->
+      <main class="form-panel">
+        <div class="form-header">
+          <h1>Create an Account</h1>
+          <p>Sign up to start building your personal bookshelf.</p>
+        </div>
+
+        <form id="registerForm" novalidate>
+          <div class="field">
+            <label for="username">Username</label>
+            <div class="input-wrapper">
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="e.g., bookworm99"
+                autocomplete="username"
+              />
+            </div>
+            <small class="error" id="usernameError"></small>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="input-wrapper">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="At least 8 characters"
+                autocomplete="new-password"
+              />
+              <button type="button" class="toggle-btn" data-target="password" aria-label="Toggle password visibility">
+                Show
+              </button>
+            </div>
+            <small class="error" id="passwordError"></small>
+          </div>
+
+          <div class="field">
+            <label for="confirmPassword">Confirm Password</label>
+            <div class="input-wrapper">
+              <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                placeholder="Re-enter your password"
+                autocomplete="new-password"
+              />
+              <button type="button" class="toggle-btn" data-target="confirmPassword" aria-label="Toggle confirm password visibility">
+                Show
+              </button>
+            </div>
+            <small class="error" id="confirmPasswordError"></small>
+          </div>
+
+          <button type="submit" class="submit-btn">Join the Bookstore</button>
+          <div class="status-banner" id="formStatus" role="status"></div>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <script src="register.js"></script>
+</body>
+</html>
