@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter & Verse | Browse Books</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="books.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="brand">📚 Chapter &amp; Verse</div>
+      <nav class="top-links">
+        <a href="index.html">Register</a>
+        <a href="forgot-password.html">Forgot Password</a>
+        <a href="books.html" class="active-link">Catalog</a>
+      </nav>
+    </header>
+
+    <!-- Main Split Frame Layout -->
+    <div class="frames-container">
+      <!-- Left Navigation Frame -->
+      <aside class="nav-frame" aria-label="Book Navigation Frame">
+        <div class="nav-header">
+          <h2>Book Catalog</h2>
+          <p>Select a book to view details</p>
+        </div>
+        <ul id="bookNavList" class="book-nav-list">
+          <!-- Book links injected dynamically by books.js -->
+        </ul>
+      </aside>
+
+      <!-- Right Content Frame -->
+      <main id="contentFrame" class="content-frame" aria-live="polite">
+        <div class="empty-state">
+          <span class="empty-icon">📖</span>
+          <h2>Select a book from the left panel</h2>
+          <p>Click any title in the navigation frame to dynamically load its synopsis, rating, and pricing details here.</p>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="books.js"></script>
+</body>
+</html>
